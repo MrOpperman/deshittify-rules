@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "host": "bol.com",
+  "description": "Blockling bol sponsored ads",
+  "rules": [
+    {
+      "description": "Gesponsord results: div.relative.flex.flex-row > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+      "ops": [
+        {
+          "action": "hide",
+          "selector": "li:has(> div[class*='grid-flow-col']), div:has(> div[class*='grid-flow-col'])",
+          "whereText": {
+            "selector": "span",
+            "includes": [
+              "Gesponsord"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "description": "Picked element",
+      "ops": [
+        {
+          "action": "hide",
+          "selector": "div.grid.row-start-1.row-end-1"
+        }
+      ]
+    }
+  ]
+}
