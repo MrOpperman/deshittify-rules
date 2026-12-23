@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "packs": [
     {
+      "host": "bol.com",
+      "description": "Blockling bol sponsored ads",
+      "file": "packs/bol.com/blockling-bol-sponsored-ads.json",
+      "rules": [
+        "Gesponsord results: div.relative.flex.flex-row > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "Picked element"
+      ]
+    },
+    {
       "host": "marktplaats.nl",
       "description": "Promoted listings and banners",
       "file": "packs/marktplaats.nl.json",
