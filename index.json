@@ -22,6 +22,20 @@
         "Picked element: #banner-bottom-dt-l",
         "Remove all the posts with, \"Bezoek website\""
       ]
+    },
+    {
+      "host": "marktplaats.nl",
+      "description": "More focus",
+      "file": "packs/marktplaats.nl/more-focus.json",
+      "rules": [
+        "Remove all posts that have the \"Topadvertentie\" label.",
+        "Remove posts that have the \"24H GRATIS BEZORGD\"",
+        "Picked element: li.bannerContainerLoading",
+        "Picked element: #banner-rubrieks-dt",
+        "Picked element: #banner-bottom-dt-l",
+        "Remove all the posts with, \"Bezoek website\"",
+        "Picked element"
+      ]
     }
   ]
 }
