@@ -3,33 +3,16 @@
   "packs": [
     {
       "host": "marktplaats.nl",
-      "description": "Remove posts that have the \"24H GRATIS BEZORGD\"",
-      "file": "packs/marktplaats-nl-24h-gratis-bezorgd.json"
-    },
-    {
-      "host": "marktplaats.nl",
-      "description": "Picked element: li.bannerContainerLoading",
-      "file": "packs/marktplaats-nl-banner-container.json"
-    },
-    {
-      "host": "marktplaats.nl",
-      "description": "Remove all the posts with, \"Bezoek website\"",
-      "file": "packs/marktplaats-nl-bezoek-website.json"
-    },
-    {
-      "host": "marktplaats.nl",
-      "description": "Picked element: #banner-bottom-dt-l",
-      "file": "packs/marktplaats-nl-bottom-banner.json"
-    },
-    {
-      "host": "marktplaats.nl",
-      "description": "Picked element: #banner-rubrieks-dt",
-      "file": "packs/marktplaats-nl-rubrieks-banner.json"
-    },
-    {
-      "host": "marktplaats.nl",
-      "description": "Remove all posts that have the \"Topadvertentie\" label.",
-      "file": "packs/marktplaats-nl-topadvertentie.json"
+      "description": "Promoted listings and banners",
+      "file": "packs/marktplaats.nl.json",
+      "rules": [
+        "Remove all posts that have the \"Topadvertentie\" label.",
+        "Remove posts that have the \"24H GRATIS BEZORGD\"",
+        "Picked element: li.bannerContainerLoading",
+        "Picked element: #banner-rubrieks-dt",
+        "Picked element: #banner-bottom-dt-l",
+        "Remove all the posts with, \"Bezoek website\""
+      ]
     }
   ]
 }
